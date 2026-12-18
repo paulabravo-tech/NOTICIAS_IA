@@ -2,8 +2,8 @@ name: Noticias economia
 
 on:
   schedule:
-    # 12:00 UTC = 7:00 a.m. en Colombia. Cambia la hora si quieres otra.
-    - cron: "0 12 * * *"
+    # 12:47 UTC = 7:47 a.m. en Colombia (minuto no redondo para evitar la cola de GitHub; llega entre 8:00 y 8:30 a.m.)
+    - cron: "47 12 * * *"
   workflow_dispatch:   # permite ejecutarlo a mano desde la pestana Actions
 
 jobs:
