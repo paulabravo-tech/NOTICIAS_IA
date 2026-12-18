@@ -2,8 +2,8 @@ name: Herramientas IA
 
 on:
   schedule:
-    # 13:00 UTC = 8:00 a.m. en Colombia (una hora despues del de economia, para no saturar Gemini).
-    - cron: "0 13 * * *"
+    # 12:47 UTC = 7:47 a.m. en Colombia (minuto no redondo para evitar la cola de GitHub; llega entre 8:00 y 8:30 a.m.)
+    - cron: "47 12 * * *"
   workflow_dispatch:   # permite ejecutarlo a mano desde la pestana Actions
 
 jobs:
